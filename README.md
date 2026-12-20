@@ -301,6 +301,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [Grammarly](https://www.grammarly.com/)
 - [ProWritingAid](https://prowritingaid.com/)
 - [Hemingway Editor](http://www.hemingwayapp.com/)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Slick Write](https://www.slickwrite.com/)
 - [Writer.com](https://www.writer.com/)
 
