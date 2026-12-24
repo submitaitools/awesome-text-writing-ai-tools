@@ -123,6 +123,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [Writesonic](https://writesonic.com/)
 - [Copysmith](https://copysmith.ai/)
 - [Rytr](https://rytr.me/)
+- [Autotouch AI](https://www.autotouch.ai/)
 
 ---
 
